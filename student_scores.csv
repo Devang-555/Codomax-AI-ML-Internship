@@ -1,9 +1,10 @@
 Name,Math,Science,English
 Alice,85,90,88
-Bob,78,82,80
+Bob,78,,80
 Charlie,92,95,91
 David,70,75,72
 Eva,88,89,90
 Frank,81,79,84
 Grace,95,93,97
 Helen,76,80,78
+Alice,85,90,88
